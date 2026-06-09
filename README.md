@@ -1,16 +1,13 @@
-## Hi there 👋
+Hello! I'm Shelley.
 
-<!--
-**codebytere-ant/codebytere-ant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Eng Stuff @ Work:
 
-Here are some ideas to get you started:
+* Working on Claude Code at @anthropics.
+* Working as a core engineer on [Electron.js](https://github.com/electron/electron)
+* Working on [Node.js](https://github.com/nodejs/node):
+  * As a Core Collaborator.
+* Automating literally all the things 🤖
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Not @ Work: 📚 - 🎶 - 🌁 - 🚲 - 🌿 - 🧩
+
+I'm  **@codebytere** everywhere - find me on [twitter](https://twitter.com/codebytere), [codebyte.re](http://codebyte.re), etc!
